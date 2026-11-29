@@ -170,15 +170,17 @@ html.js .reveal{opacity:1!important;translate:none!important;transition:none!imp
 html[data-theme="dark"] .tool .logo{background:#eef3f3}
 @media(max-width:560px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .thumb.fit{object-fit:contain;object-position:center;background:var(--soft)}
-.about-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:start}
-.about-photo{align-self:stretch}
-.stick{position:sticky;top:96px;padding:18px 16px 0 0}
-.portrait{margin:0;width:100%;max-width:290px;border-radius:50%}
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:40px;align-items:start}
+.about-photo{align-self:start}
+.stick{padding:20px 16px 0 16px}
+.portrait{margin:0;width:100%;max-width:340px;border-radius:50%}
 .p-frame{position:relative;border-radius:50%;padding:7px;background:linear-gradient(145deg,#52b8c4,#1f6f78 55%,#0f3b42);box-shadow:0 22px 44px rgba(15,60,66,.38)}
 .p-frame::before{content:"";position:absolute;inset:-16px;border-radius:50%;border:2px solid var(--teal);opacity:.35;pointer-events:none}
 .p-frame img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:5px solid var(--paper);filter:none!important}
-@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:6px}.about-photo{order:-1}.stick{position:static;padding:20px 0 26px 18px}.portrait{max-width:180px}}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:6px}.about-photo{order:-1}.stick{position:static;padding:20px 0 26px 18px}.portrait{max-width:190px}}
 /* ===== FEATURES (end) ===== */
+.wrap{max-width:1040px}
+.name-block{font-size:clamp(1.4rem,3.1vw,2.1rem)}
 </style>
 <script>(function(){var r=document.documentElement,m='auto';try{m=localStorage.getItem('theme-mode')||'auto'}catch(e){}if(m!=='light'&&m!=='dark')m='auto';var h=new Date().getHours(),t=m==='auto'?(h>=6&&h<18?'light':'dark'):m;r.setAttribute('data-theme',t);r.setAttribute('data-mode',m);r.classList.add('js')})()</script>
 </head>
@@ -192,10 +194,10 @@ html[data-theme="dark"] .tool .logo{background:#eef3f3}
 </div></div></nav>
 
 <header class="hero"><div class="wrap">
-<p class="name-block reveal">ADETOLA TEMITOPE SAMUEL</p>
-<p class="role-line reveal">Junior Data Analyst | Excel, Google Sheets, SQL, Power BI</p>
 <div class="about-grid">
 <div class="about-text">
+<p class="name-block reveal">ADETOLA TEMITOPE SAMUEL</p>
+<p class="role-line reveal">Junior Data Analyst | Excel, Google Sheets, SQL, Power BI</p>
 <h1 class="reveal">About Me</h1>
 <p class="lead reveal">I am a results-driven Data Analyst with approximately 1 year of experience working with data, supporting business operations, managing databases, and transforming raw information into meaningful insights that support better decision-making.</p>
 <p class="lead sm reveal">I am passionate about using data to solve business problems, improve operational efficiency, and help organizations make informed, data-driven decisions.</p>
